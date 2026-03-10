@@ -1,0 +1,133 @@
+@font-face {
+  font-family: "Cabinet Grotesk";
+  src: url("/assets/fonts/CabinetGrotesk-Variable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Outfit";
+  src: url("/assets/fonts/Outfit-Variable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Light mode — warm industrial */
+    --background: 0.97 0.008 75;
+    --foreground: 0.18 0.025 255;
+    --card: 1 0 0;
+    --card-foreground: 0.18 0.025 255;
+    --popover: 1 0 0;
+    --popover-foreground: 0.18 0.025 255;
+    --primary: 0.7 0.16 55;
+    --primary-foreground: 0.99 0 0;
+    --secondary: 0.93 0.015 75;
+    --secondary-foreground: 0.18 0.025 255;
+    --muted: 0.93 0.012 75;
+    --muted-foreground: 0.52 0.03 255;
+    --accent: 0.55 0.13 228;
+    --accent-foreground: 0.99 0 0;
+    --destructive: 0.58 0.22 25;
+    --destructive-foreground: 0.99 0 0;
+    --border: 0.88 0.018 75;
+    --input: 0.88 0.018 75;
+    --ring: 0.7 0.16 55;
+    --radius: 0.75rem;
+    --chart-1: 0.55 0.13 228;
+    --chart-2: 0.62 0.15 150;
+    --chart-3: 0.7 0.16 55;
+    --chart-4: 0.58 0.22 25;
+    --chart-5: 0.65 0.12 310;
+    --sidebar: 0.97 0.008 75;
+    --sidebar-foreground: 0.18 0.025 255;
+    --sidebar-primary: 0.7 0.16 55;
+    --sidebar-primary-foreground: 0.99 0 0;
+    --sidebar-accent: 0.93 0.015 75;
+    --sidebar-accent-foreground: 0.18 0.025 255;
+    --sidebar-border: 0.88 0.018 75;
+    --sidebar-ring: 0.7 0.16 55;
+  }
+
+  .dark {
+    /* Dark mode — deep slate with amber accents */
+    --background: 0.14 0.015 255;
+    --foreground: 0.94 0.01 75;
+    --card: 0.18 0.015 255;
+    --card-foreground: 0.94 0.01 75;
+    --popover: 0.18 0.015 255;
+    --popover-foreground: 0.94 0.01 75;
+    --primary: 0.76 0.17 55;
+    --primary-foreground: 0.13 0.01 255;
+    --secondary: 0.22 0.015 255;
+    --secondary-foreground: 0.94 0.01 75;
+    --muted: 0.22 0.015 255;
+    --muted-foreground: 0.62 0.02 255;
+    --accent: 0.6 0.13 228;
+    --accent-foreground: 0.99 0 0;
+    --destructive: 0.6 0.22 25;
+    --destructive-foreground: 0.99 0 0;
+    --border: 0.26 0.015 255;
+    --input: 0.26 0.015 255;
+    --ring: 0.76 0.17 55;
+    --chart-1: 0.62 0.14 228;
+    --chart-2: 0.66 0.16 150;
+    --chart-3: 0.76 0.17 55;
+    --chart-4: 0.62 0.22 25;
+    --chart-5: 0.68 0.13 310;
+    --sidebar: 0.14 0.015 255;
+    --sidebar-foreground: 0.94 0.01 75;
+    --sidebar-primary: 0.76 0.17 55;
+    --sidebar-primary-foreground: 0.13 0.01 255;
+    --sidebar-accent: 0.22 0.015 255;
+    --sidebar-accent-foreground: 0.94 0.01 75;
+    --sidebar-border: 0.26 0.015 255;
+    --sidebar-ring: 0.76 0.17 55;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body;
+    font-size: 15px;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-display font-semibold;
+  }
+}
+
+/* Mobile scrolling */
+.scroll-area {
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Print styles */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  body {
+    background: white;
+    color: black;
+  }
+}
